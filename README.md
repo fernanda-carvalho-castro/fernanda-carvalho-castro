@@ -19,8 +19,6 @@ Estudante de **Engenharia de Software** e estagiária no **IPqM – Marinha do B
 
 </div>
 
-**C++** · Qt Creator · Linux · Git · Testes e validação de software · Scrum · Asana
-
 ---
 
 ## 🔧 O que eu construo
