@@ -31,10 +31,6 @@
 - Testes e validação de software
 - Testes unitários em C++ com GoogleTest
 
-## 📚 Em estudo
-
-- Fundamentos de sinais e processamento digital de sinais
-
 ---
 
 <div align="center">
