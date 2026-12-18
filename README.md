@@ -2,7 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BD93F9&center=true&vCenter=true&width=460&lines=Ol%C3%A1%2C+eu+sou+a+Fernanda+%F0%9F%91%8B" alt="Typing SVG" />
 
-Estudante de **Engenharia de Software** e estagiária no **IPqM – Marinha do Brasil**, onde trabalho com sistemas em C++ em ambiente de alta criticidade: requisitos, testes e validação.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fernanda%20Carvalho%20de%20Castro-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernanda-carvalho-de-castro/)
 [![Gmail](https://img.shields.io/badge/Gmail-fernandacarvalho160.fc%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fernandacarvalho160.fc@gmail.com)
