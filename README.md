@@ -31,12 +31,11 @@ Estudante de **Engenharia de Software** e estagiária no **IPqM – Marinha do B
 ## 🎯 Foco atual
 
 - Desenvolvimento de software júnior · C++ · requisitos
-- Testes de software (QA): manuais, de API e automatizados
+- Testes e validação de software
 - Testes unitários em C++ com GoogleTest
 
 ## 📚 Em estudo
 
-- Testes automatizados (Playwright/Cypress)
 - Fundamentos de sinais e processamento digital de sinais
 
 ---
