@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=BD93F9&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+a+Fernanda+%F0%9F%91%8B;Engenharia+de+Software+%7C+C%2B%2B+%C2%B7+Qt+%C2%B7+Linux;Sistemas+cr%C3%ADticos%2C+testes+e+automa%C3%A7%C3%A3o" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BD93F9&center=true&vCenter=true&width=460&lines=Ol%C3%A1%2C+eu+sou+a+Fernanda+%F0%9F%91%8B" alt="Typing SVG" />
 
 Estudante de **Engenharia de Software** e estagiária no **IPqM – Marinha do Brasil**, onde trabalho com sistemas em C++ em ambiente de alta criticidade: requisitos, testes e validação.
 
